@@ -1,0 +1,25 @@
+# fastapi
+# gradio
+# #boto3
+# pandas
+# langchain
+# langchain-community
+# langgraph
+# sentence-transformers
+# faiss-cpu
+# uvicorn
+# ollama
+
+fastapi
+uvicorn
+langgraph
+langchain-community
+ollama
+faiss-cpu
+sentence-transformers
+gradio
+python-multipart
+plotly
+seaborn
+matplotlib
+PyPDF2
